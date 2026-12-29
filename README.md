@@ -2,6 +2,8 @@
 
 **One AI-curated business intelligence brief in your messenger, every morning.**
 
+![demo](assets/demo.png)
+
 Every day at 09:00 this pipeline collects ~150+ items from 18 free sources (Hacker News,
 GitHub Trending, Zhihu, 36kr, QbitAI, Medium, The Verge, Reddit, YouTube, Bing News …),
 runs an LLM filter over them (keep / drop / categorize / one-line why), and renders a
