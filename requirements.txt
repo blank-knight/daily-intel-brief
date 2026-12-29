@@ -1,0 +1,2 @@
+# Zero third-party runtime dependencies — Python 3.10+ stdlib only.
+# Optional: ui.py (not included in public v1) would need fastapi/pydantic/pyyaml.
